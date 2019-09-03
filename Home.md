@@ -6,4 +6,4 @@ There is a file (nmc-p9-batch-gitlab-ci.yml): gitlab-ci.yaml was created specifi
 
 The NERSC example:
 
-There is a file (calc_pi_NERSC_Cori.yml):
+There is a file (calc_pi_NERSC_Cori.yml): was created specifically for the NERSC Cori platform batch runner based in the existing .travis.yaml file.  The travis ci job appears to be created for an ubuntu based x86_64 system.
