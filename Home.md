@@ -6,4 +6,4 @@ There is a file (nmc-p9-batch-gitlab-ci.yml): gitlab-ci.yaml was created specifi
 
 The NERSC example:
 
-There is a file ():
+There is a file (calc_pi_NERSC_Cori.yml):
