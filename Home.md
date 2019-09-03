@@ -2,7 +2,7 @@ There are two examples of how to build and execute the calc_pi examples using gi
 
 The NMC example:
 
-There is a file (): gitlab-ci.yaml was created specifically for the NMC P9 batch runner based in the existing .travis.yaml file.  The travis ci job appears to be created for an ubuntu based x86_64 system.
+There is a file (nmc-p9-batch-gitlab-ci.yml): gitlab-ci.yaml was created specifically for the NMC P9 batch runner based in the existing .travis.yaml file.  The travis ci job appears to be created for an ubuntu based x86_64 system.
 
 The NERSC example:
 
