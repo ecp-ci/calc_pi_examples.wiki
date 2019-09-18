@@ -1,4 +1,4 @@
-There are two examples of how to build and execute the calc_pi examples using ECP gitlab-ci.  ECP gitlab-ci refers to the OnyxPoint enhanced gitlab version that contains many security and feature improvements which allow ECP users to run gitlab-ci across multiple laboratory resources safely.
+There are two examples of how to build and execute the calc_pi examples using ECP gitlab-ci.  ECP gitlab-ci refers to the OnyxPoint enhanced gitlab version that contains many security and feature improvements which allow ECP users to run gitlab-ci across multiple laboratory resources safely.  The examples build the calc_pi code and then execute a set of tests reporting failure and success for a number of tests.
 
 The NMC examples:
 
